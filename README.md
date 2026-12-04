@@ -42,9 +42,8 @@ road-age-traffic-wyoming/
 ├── docs/
 │   ├── README.md              ← which output file feeds which slide
 │   └── *.csv, *.png, *.md     ← tables, figures and memos produced by the notebooks
-├── presentation/              ← slide deck (.pptx and .pdf)
-└── project_management/
-    └── sprint_guides/         ← each member's Sprint 1–2 task guide, with the Sprint 3 plan at the end (Jira boards are in the deck appendix)
+└── presentation/              ← slide deck (.pptx and .pdf)
+
 ```
 
 ---
