@@ -144,7 +144,7 @@ SEs are computed on a random sample of 20,000 segments when the data are larger 
 | Member | Role | Owns |
 |---|---|---|
 | Nandita | Data lead (Sprint 1 PM) | Data acquisition, variables and snapshot, measured-count robustness, permutation analysis |
-| Rawane | Provenance & writing (Sprint 4 PM) | Metadata audit, baseline OLS, `threshold.py`, memo and report |
+| Rawane | Provenance & writing | Metadata audit, baseline OLS, `threshold.py`, memo and report |
 | Trent | Network | Cleaning, adjacency graph, spatial weights, Moran's I / LISA, M1 spatial features |
 | Kevin | Spatial stats & validation (Sprint 2 PM) | Correlogram and county blocks, Conley SEs, `tier2_ml.ipynb` |
 | Hyowon | Modeling & visuals (Sprint 3 PM) | Plots, spatial error model, β_age table, results table |
