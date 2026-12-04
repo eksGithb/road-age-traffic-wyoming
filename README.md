@@ -164,9 +164,8 @@ SEs are computed on a random sample of 20,000 segments when the data are larger 
 
 Full references are on slide 17 of the deck.
 
-## AI disclosure.
 
-   ## AI disclosure
+## AI disclosure
 
 We used Claude (Anthropic) throughout this project. It helped us write and fix code for many of
 the notebooks, organize the files into this repository, and draft the README, result summaries
