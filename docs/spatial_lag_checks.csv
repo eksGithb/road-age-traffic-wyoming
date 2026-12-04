@@ -1,0 +1,14 @@
+section,check,result
+leakage,Held-out traffic never changes the traffic lag (synthetic),1.0
+leakage,Training segments never average themselves (vs. brute force),1.0
+leakage,"Held-out traffic never changes the traffic lag (real data, Campbell held out)",1.0
+overlap,"corr_age_vs_lag_age, k = 5",0.7006110764450225
+overlap,"corr_age_vs_lag_age, k = 10",0.7052143340750721
+overlap,"corr_age_vs_lag_age, k = 15",0.6977794895469629
+overlap,"corr_dist_vs_lag_dist, k = 5",0.9999444634619582
+overlap,"corr_dist_vs_lag_dist, k = 10",0.9999146300128673
+overlap,"corr_dist_vs_lag_dist, k = 15",0.9998820884550416
+distance,median_km (county-blocked),27.366739510961228
+distance,median_km (random),1.4791288418628659
+distance,mean_corr (county-blocked),0.3490242574954702
+distance,mean_corr (random),0.9634876484825144

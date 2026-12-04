@@ -1,0 +1,5 @@
+method,beta_age,se,ci_lo,ci_hi,p,n,source,lambda,pct_per_decade,verdict
+"Conley, 12 km (½× range)",0.021985,0.006734,0.008785,0.035184,0.001097,20000,Kevin,,24.588983,Statistically significant; size uncertain (CI crosses the threshold)
+"Conley, 25 km (correlogram range, PRIMARY)",0.021985,0.008958,0.004427,0.039542,0.014118,20000,Kevin,,24.588983,Statistically significant; size uncertain (CI crosses the threshold)
+"Conley, 50 km (2× range)",0.021985,0.010545,0.001317,0.042652,0.037081,20000,Kevin,,24.588983,Statistically significant; size uncertain (CI crosses the threshold)
+Spatial error model (network),0.00159,0.000152,0.001292,0.001888,0.0,292155,Hyowon,0.946824,1.602729,"Statistically significant, but too small to matter"

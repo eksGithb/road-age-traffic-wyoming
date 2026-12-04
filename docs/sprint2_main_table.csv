@@ -1,0 +1,11 @@
+method,beta_age,se,ci_lo,ci_hi,p,n,from,pct_per_decade,verdict
+"Original model (v1), HC3",0.0279,0.0002,0.0274,0.0284,0.0,292155,Rawane,32.194,Statistically significant and practically meaningful
+"Baseline, HC3",0.0217,0.0007,0.0204,0.0231,0.0,292155,Rawane,24.2617,Statistically significant and practically meaningful
+"Baseline, county-clustered",0.0217,0.0099,0.0024,0.0411,0.0276,292155,Rawane,24.2617,Statistically significant; size uncertain (CI crosses the threshold)
+"Conley, 12 km (½× range)",0.022,0.0067,0.0088,0.0352,0.0011,20000,Kevin,24.589,Statistically significant; size uncertain (CI crosses the threshold)
+"Conley, 25 km (correlogram range, PRIMARY)",0.022,0.009,0.0044,0.0395,0.0141,20000,Kevin,24.589,Statistically significant; size uncertain (CI crosses the threshold)
+"Conley, 50 km (2× range)",0.022,0.0105,0.0013,0.0427,0.0371,20000,Kevin,24.589,Statistically significant; size uncertain (CI crosses the threshold)
+Spatial error model (network),0.0016,0.0002,0.0013,0.0019,0.0,292155,Hyowon,1.6027,"Statistically significant, but too small to matter"
+USGS estimated traffic,0.0217,0.0099,0.0024,0.0411,0.0276,292155,Nandita,24.2617,Statistically significant; size uncertain (CI crosses the threshold)
+"USGS traffic, same matched segments",0.0721,0.0204,0.0322,0.1121,0.0004,33426,Nandita,105.7455,Statistically significant and practically meaningful
+WYDOT traffic (HPMS),0.0476,0.0124,0.0233,0.0718,0.0001,33426,Nandita,60.9365,Statistically significant and practically meaningful

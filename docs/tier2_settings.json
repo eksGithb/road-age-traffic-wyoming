@@ -1,0 +1,35 @@
+{
+  "demo": false,
+  "specs": [
+    "M0",
+    "M1"
+  ],
+  "sample_frac": 0.1,
+  "n_segments": 29216,
+  "n_blocks": 23,
+  "n_perm": 5,
+  "k_lags": [
+    5,
+    10,
+    15
+  ],
+  "k_moran": 5,
+  "seed": 403,
+  "rf_params": {
+    "n_estimators": 60,
+    "max_depth": 15,
+    "min_samples_leaf": 5,
+    "max_features": 0.5,
+    "max_samples": 0.3,
+    "random_state": 403
+  },
+  "xgb_params": {
+    "n_estimators": 150,
+    "learning_rate": 0.1,
+    "max_depth": 6,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "tree_method": "hist",
+    "random_state": 403
+  }
+}

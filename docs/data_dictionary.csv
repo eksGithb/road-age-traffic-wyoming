@@ -1,0 +1,21 @@
+variable,file,definition,units,source,notes
+keyID,data/raw/FORT_Roads_Age_Traffic.shp,Unique road-segment id in the USGS release,id,USGS release,Becomes seg_id
+ENTITY_LAB,data/raw/FORT_Roads_Age_Traffic.shp,"Road class code: 1700203 divided primary highway, 1700201 primary, 1700205 secondary, 1700209 light-duty, 1700210 graded natural-surface, 1700402 interchange ramp",code,USGS release,1700203 is the interstate proxy
+road_age,data/raw/FORT_Roads_Age_Traffic.shp,"Predicted build year, 1986-2015",year,USGS release,1986 means existed by 1986 (left-censored)
+a_YYYY_p,data/raw/FORT_Roads_Age_Traffic.shp,"Predicted AADT, all vehicles, year YYYY (1986-2020)",vehicles/day,USGS release,"-9999 = not available (road not built yet, no prediction, or unreliable)"
+a_YYYY_lpi,data/raw/FORT_Roads_Age_Traffic.shp,"Lower 5% prediction bound of AADT, all vehicles, year YYYY",vehicles/day,USGS release,-9999 = not available
+a_YYYY_upi,data/raw/FORT_Roads_Age_Traffic.shp,"Upper 95% prediction bound of AADT, all vehicles, year YYYY",vehicles/day,USGS release,-9999 = not available
+t_YYYY_p,data/raw/FORT_Roads_Age_Traffic.shp,"Predicted AADT, trucks only, year YYYY",trucks/day,USGS release,-9999 = not available; lpi/upi bounds as for a_
+seg_id,data/clean/snapshot_2020.parquet,Road-segment id (= keyID),id,"Nandita, snapshot",Join key for every clean file
+build_year,data/clean/snapshot_2020.parquet,Build year (= road_age),year,"Nandita, snapshot",1986 = existed by 1986
+aadt,data/clean/snapshot_2020.parquet,"2020 AADT, all vehicles (= a_2020_p)",vehicles/day,"Nandita, snapshot",-9999 rows dropped
+age,data/clean/snapshot_2020.parquet,Road age in 2020 = 2020 - build_year,years,"Nandita, snapshot",Capped at 34 (built by 1986)
+pre1986,data/clean/snapshot_2020.parquet,"1 if build_year = 1986 (existed by 1986), else 0",0/1,"Nandita, snapshot",Flags the censored ages
+log_aadt,data/clean/snapshot_2020.parquet,Outcome: log(1 + AADT 2020),log vehicles/day,"Nandita, snapshot",Model outcome
+log_dist_interstate,data/clean/snapshot_2020.parquet,log(1 + distance to nearest divided primary highway in km),log km,"Nandita, snapshot",Network-access control
+road_class,data/clean/snapshot_2020.parquet,Road class name from ENTITY_LAB,category,"Nandita, snapshot",Fixed effect in every model
+county,data/clean/snapshot_2020.parquet,Wyoming county the segment midpoint falls in,category,"Nandita, snapshot (TIGER counties)",Clusters and CV blocks
+geometry,data/clean/snapshot_2020.parquet,Segment line geometry,EPSG:5070 (m),USGS release,
+block,data/clean/county_blocks.csv,Cross-validation block a county belongs to,category,"Kevin, county_blocks.csv",From the correlogram range
+fitted,data/clean/baseline_residuals.parquet,Baseline model fitted value,log vehicles/day,"Rawane, baseline_residuals.parquet",
+resid,data/clean/baseline_residuals.parquet,Baseline model residual = log_aadt - fitted,log vehicles/day,"Rawane, baseline_residuals.parquet",Used for Moran's I / LISA

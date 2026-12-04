@@ -1,0 +1,4 @@
+method,beta_age,se,ci_lo,ci_hi,p,n,pct_per_decade,verdict
+"Original model (v1), HC3",0.02791,0.000245,0.02743,0.028389,0.0,292155,32.193447,Statistically significant and practically meaningful
+"Baseline, HC3",0.021722,0.00068,0.020388,0.023055,0.0,292155,24.261398,Statistically significant and practically meaningful
+"Baseline, county-clustered",0.021722,0.009863,0.00239,0.041053,0.027643,292155,24.261398,Statistically significant; size uncertain (CI crosses the threshold)

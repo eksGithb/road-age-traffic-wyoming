@@ -1,0 +1,21 @@
+# Large original downloads: see data/README.md
+data/raw/*
+!data/raw/.gitkeep
+
+# Over GitHub's 25 MB web-upload limit: rebuilt by the notebooks
+data/clean/snapshot_2020.parquet
+data/clean/roads_clean.parquet
+data/clean/roads_clean_original.parquet
+data/clean/panel.parquet
+data/clean/spatial_model_residuals_rerun.csv
+
+# Synthetic test outputs: never part of the results
+demo_outputs/
+
+# Python / Jupyter / Mac clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+~$*

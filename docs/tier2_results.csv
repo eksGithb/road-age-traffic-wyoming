@@ -1,0 +1,5 @@
+Model,Blocked-CV RMSE,Blocked-CV MAE,Residual Moran's I,"ΔRMSE, age permuted",Random-CV RMSE,Blocked MAE (vehicles/day)
+M0 · RF,1.019 ± 0.236,0.815,0.891 (p 0.010),+0.011,0.855,"1,550"
+M0 · XGBoost,1.019 ± 0.210,0.817,0.890 (p 0.010),+0.012,0.854,"1,554"
+M1 · RF,1.095 ± 0.300,0.821,0.910 (p 0.010),+0.000,0.281,"1,545"
+M1 · XGBoost,1.086 ± 0.297,0.816,0.909 (p 0.010),+0.001,0.278,"1,538"

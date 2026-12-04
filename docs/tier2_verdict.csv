@@ -1,0 +1,5 @@
+model,learner,n_blocks,mean_delta_rmse,ci_lo,ci_hi,fold_sd_rmse,ratio_to_sd,blocks_delta_positive,passes,final_spec,overall_tier2
+M0,RF,23,0.0113,0.00392,0.01869,0.23631,0.04784,17,False,False,fails
+M0,XGBoost,23,0.01232,0.00469,0.01995,0.20987,0.05869,16,False,False,fails
+M1,RF,23,0.0001,-1e-05,0.0002,0.29953,0.00033,15,False,True,fails
+M1,XGBoost,23,0.00086,0.00044,0.00128,0.29665,0.00291,21,False,True,fails

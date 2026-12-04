@@ -1,0 +1,16 @@
+# Python 3.12 (course kernel: anaconda-2025.12-py312)
+numpy<2.4
+pandas
+scipy
+matplotlib
+geopandas
+pyogrio
+pyarrow
+shapely
+statsmodels
+scikit-learn
+xgboost
+libpysal
+esda
+spreg
+tabulate
