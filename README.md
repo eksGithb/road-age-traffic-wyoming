@@ -150,7 +150,7 @@ SEs are computed on a random sample of 20,000 segments when the data are larger 
 | Kevin | Spatial stats & validation (Sprint 2 PM) | Correlogram and county blocks, Conley SEs, `tier2_ml.ipynb` |
 | Hyowon | Modeling & visuals (Sprint 3 PM) | Plots, spatial error model, β_age table, results table |
 
-One-week sprints: Sprint 1 Nov 16–22, Sprint 2 Nov 23–29, Sprint 3 Nov 30–Dec 6, Sprint 4 Dec 7–13 (writing).
+
 
 ---
 
