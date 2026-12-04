@@ -166,4 +166,11 @@ Full references are on slide 17 of the deck.
 
 ## AI disclosure.
 
-    We used Claude (Anthropic) throughout this project. It helped us write and fix code for many of the notebooks, organize the files into this repository, and draft the README, result summaries and slide text. We designed the study ourselves (research question, hypotheses, the ±0.01 threshold, the two-tier decision rule), ran every notebook on the real USGS data, checked the outputs against each other, and edited the final text and slides. Every number reported here comes from our own runs of the notebooks. We reviewed all of it and take responsibility for it.
+   ## AI disclosure
+
+We used Claude (Anthropic) throughout this project. It helped us write and fix code for many of
+the notebooks, organize the files into this repository, and draft the README, result summaries
+and slide text. We designed the study ourselves (research question, hypotheses, the ±0.01
+threshold, the two-tier decision rule), ran every notebook on the real USGS data, checked the
+outputs against each other, and edited the final text and slides. Every number reported here
+comes from our own runs of the notebooks. We reviewed all of it and take responsibility for it.
