@@ -18,7 +18,7 @@ spatial dependence are accounted for?
 
 | Step | What to open | Time |
 |---|---|---|
-| 1 | **The presentation:** Final: [PDF](presentation/Road_Age_Project_Final.pdf) · [PowerPoint](presentation/Road_Age_Project_Final.pptx) (video link below). Draft: [PDF](presentation/Road_Age_Project_Draft.pdf) · [PowerPoint](presentation/Road_Age_Project_Draft.pptx) | 12 min |
+| 1 | **The presentation:** Final: [PDF](presentation/Road_Age_Project_Final.pdf) · [PowerPoint](presentation/Road_Age_Project_Final.pptx) . Draft: [PDF](presentation/Road_Age_Project_Draft.pdf) · [PowerPoint](presentation/Road_Age_Project_Draft.pptx) · (video link below) | 12 min |
 | 1b | **The report:** [`report/Road_Age_Final_Report.pdf`](report/Road_Age_Final_Report.pdf) | 15 min |
 | 2 | **The results:** [Results at a glance](#results-at-a-glance) below, then the tables in [`docs/`](docs/) | 5 min |
 | 3 | **The code:** the notebooks in [`notebooks/`](notebooks/), in the [run order](#run-order) below. Each one is saved with its outputs, so you can read it without running anything | 15 min |
