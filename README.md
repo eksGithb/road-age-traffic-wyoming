@@ -31,6 +31,10 @@ spatial dependence are accounted for?
 > - *Slide 14:* M1's random-split gain is optimistic, not a leak (the leakage checks pass). Age's ΔRMSE is now shown with paired 95% CIs next to road class and distance to the interstate.
 > - *Slides 2, 7 and 9:* the stretch questions were dropped, the wild bootstrap was run, and Ding et al. (2025) is cited.
 
+**Final presentation video:** [watch the final presentation](PASTE-NEW-VIDEO-LINK-HERE)
+
+**Draft presentation video (before the draft feedback):** [watch the draft recording](https://gmuedu-my.sharepoint.com/:p:/g/personal/rlehouim_gmu_edu/cQqCte9rbgCfRYG7eziG7lKZEgUDOuzw5zT8Q3Dmd_3EU2ViNA)
+
 ---
 
 ## Repository map
