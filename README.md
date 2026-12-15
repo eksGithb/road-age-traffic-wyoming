@@ -24,6 +24,11 @@ spatial dependence are accounted for?
 | 4 | *(Optional)* **Reproduce it:** [How to run](#how-to-run) | ~30 min |
 
 **Video presentation:** [(https://gmuedu-my.sharepoint.com/:p:/g/personal/rlehouim_gmu_edu/cQqCte9rbgCfRYG7eziG7lKZEgUDOuzw5zT8Q3Dmd_3EU2ViNA)]
+> *Recorded before the draft review. The slides, README and report include these corrections, which the recording does not:*
+> - *Slide 11:* the spatial error model removes the positive clustering (kNN Moran's I ≈ 0), but on the road network it overshoots to −0.15 (p = 0.001).
+> - *Slide 12:* the spatial error model decides the size of β_age: 0.0016 (95% CI 0.0013 to 0.0019), real but too small to matter. H₀ is rejected under Conley SEs and the spatial error model, but not under the county wild cluster bootstrap (p = 0.14).
+> - *Slide 14:* M1's random-split gain is optimistic, not a leak (the leakage checks pass). Age's ΔRMSE is now shown with paired 95% CIs next to road class and distance to the interstate.
+> - *Slides 2, 7 and 9:* the stretch questions were dropped, the wild bootstrap was run, and Ding et al. (2025) is cited.
 
 ---
 
