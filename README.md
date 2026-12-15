@@ -23,7 +23,7 @@ spatial dependence are accounted for?
 | 3 | **The code:** the notebooks in [`notebooks/`](notebooks/), in the [run order](#run-order) below. Each one is saved with its outputs, so you can read it without running anything | 15 min |
 | 4 | *(Optional)* **Reproduce it:** [How to run](#how-to-run) | ~30 min |
 
-**Video presentation:** _[add link]_
+**Video presentation:** [(https://gmuedu-my.sharepoint.com/:p:/g/personal/rlehouim_gmu_edu/cQqCte9rbgCfRYG7eziG7lKZEgUDOuzw5zT8Q3Dmd_3EU2ViNA)]
 
 ---
 
