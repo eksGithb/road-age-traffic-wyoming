@@ -1,9 +1,0 @@
-what_is_tested,weights,n,morans_I,z,p,dropped_no_neighbor
-log(1 + AADT),"kNN, k = 5",292155,0.977,847.6584,0.001,
-log(1 + AADT),Network (shared endpoints),292155,0.9809,693.8219,0.001,0.0
-Baseline residuals,"kNN, k = 5",292155,0.9567,825.2559,0.001,
-Baseline residuals,Network (shared endpoints),292155,0.9634,683.2644,0.001,0.0
-Spatial error model residuals (filtered),"kNN, k = 5",292155,-0.0024,-2.2192,0.018,
-Spatial error model residuals (filtered),Network (shared endpoints),292155,-0.1465,-104.6981,0.001,0.0
-"Spatial error model residuals (before filtering, reference)","kNN, k = 5",292155,0.9764,845.3885,0.001,
-"Spatial error model residuals (before filtering, reference)",Network (shared endpoints),292155,0.9798,701.9598,0.001,0.0
