@@ -1,7 +1,7 @@
 """Run every notebook in the README's run order and save each one WITH its outputs.
 
 Usage, from the repository root:
-    python run_all.py              # everything (downloads the raw data first: needs internet, ~30-60 min)
+    python run_all.py              # everything (downloads the raw data first: needs internet, 30-60 min)
     python run_all.py --from 4     # start at step 4 (skip the data download and rebuild)
     python run_all.py --only 10    # run one step
 
