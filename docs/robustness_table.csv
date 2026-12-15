@@ -1,0 +1,4 @@
+method,beta_age,se,ci_lo,ci_hi,p,n,pct_per_decade,verdict
+USGS estimated traffic,0.021722,0.009863,0.00239,0.041053,0.027643,292155,24.261398,Statistically significant; size uncertain (CI crosses the threshold)
+"USGS traffic, same matched segments",0.072147,0.020378,0.032207,0.112087,0.000399,33426,105.745379,Statistically significant and practically meaningful
+WYDOT traffic (HPMS),0.047584,0.012368,0.023342,0.071825,0.000119,33426,60.935845,Statistically significant and practically meaningful

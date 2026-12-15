@@ -1,0 +1,2 @@
+method,beta_age,se,ci_lo,ci_hi,p,n,pct_per_decade,verdict
+"Baseline, county wild cluster bootstrap (Webb, B = 9,999)",0.021722,0.009863,-0.007604,0.052146,0.1438,292155,24.261398,Inconclusive (CI too wide)
